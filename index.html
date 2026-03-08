@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mona's Cakes - Premium handcrafted cakes for your special celebrations. Fresh, customized, and delivered in Pune.">
+    <meta name="keywords" content="cakes, bakery, customized cakes, Pune, fresh cakes, birthday cakes">
+    <meta name="author" content="Mona's Cakes">
+    <meta property="og:title" content="Mona's Cakes | Premium Bakery Experience">
+    <meta property="og:description" content="Handcrafted with love and the finest ingredients for your special celebrations.">
+    <meta property="og:image" content="/og-image.jpg">
+    <meta property="og:url" content="https://monas-cakes.com">
+    <meta name="theme-color" content="#4a3438">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <title>Mona's Cakes | Premium Bakery Experience</title>
+    
+    <!-- Preconnect to external resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <!-- Google Fonts with font-display=swap for better LCP -->
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Main stylesheet -->
+    <link rel="stylesheet" href="style.css" media="all">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='75' font-size='90'>🧁</text></svg>">
+    
+    <!-- Skip to main content for accessibility -->
+    <style>
+        .skip-to-main {
+            position: absolute;
+            top: -40px;
+            left: 0;
+            background: #d9788f;
+            color: white;
+            padding: 8px;
+            text-decoration: none;
+            z-index: 100;
+        }
+        .skip-to-main:focus {
+            top: 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Skip to main content link -->
+    <a href="#main-content" class="skip-to-main">Skip to main content</a>
+
+    <!-- Preloader Screen -->
+    <div id="loading" role="status" aria-label="Loading page">
+        <div class="loader-inner">
+            <div class="spinner" aria-hidden="true"></div>
+            <p id="progress-text" aria-live="polite">0%</p>
+            <p class="loader-label">Preparing your experience</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" role="navigation" aria-label="Main navigation">
+        <a href="#" class="logo" aria-label="Mona's Cakes - Home">Mona's Cakes</a>
+        <div class="nav-links" id="nav-links">
+            <a href="#hero">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#gallery">Our Story</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#order" class="btn-order">Order Now</a>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+            <span aria-hidden="true"></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-nav-overlay" id="mobile-nav-overlay" role="navigation" aria-label="Mobile navigation">
+        <div class="mobile-nav-links">
+            <a href="#hero" onclick="closeMobileNav()">Home</a>
+            <a href="#menu" onclick="closeMobileNav()">Menu</a>
+            <a href="#gallery" onclick="closeMobileNav()">Our Story</a>
+            <a href="#reviews" onclick="closeMobileNav()">Reviews</a>
+            <a href="#order" class="btn-order" onclick="closeMobileNav()">Order Now</a>
+        </div>
+    </div>
+
+    <!-- Beautiful Hero Section -->
+    <header id="hero" class="hero-section" role="banner">
+        <div class="hero-content">
+            <span class="hero-eyebrow">Est. 2018</span>
+            <h1 class="hero-title">Sweet Moments<br><em>Made Fresh</em></h1>
+            <p class="hero-subtitle">Handcrafted with love and the finest ingredients for your special celebrations.</p>
+            <a href="#menu" class="btn-order btn-large">Explore Menu</a>
+        </div>
+        <!-- Decorative Floating Elements -->
+        <div class="floating-item float-1" aria-hidden="true">🧁</div>
+        <div class="floating-item float-2" aria-hidden="true">✨</div>
+        <div class="floating-item float-3" aria-hidden="true">🌸</div>
+    </header>
+
+    <!-- Content Sections Revealed after animation -->
+    <div class="content-wrapper" id="main-content" role="main">
+
+        <!-- Decorative Wave Divider -->
+        <div class="section-divider" aria-hidden="true">
+            <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="#fdfbf7" />
+            </svg>
+        </div>
+
+        <!-- Menu Section -->
+        <section id="menu" aria-labelledby="menu-title">
+            <div class="section-header">
+                <span class="section-tag">Our Offerings</span>
+                <h2 class="section-title" id="menu-title">Signature Cakes<br>& Pastries</h2>
+                <p class="section-subtitle">Every creation is a small act of love, baked fresh daily.</p>
+            </div>
+            <div class="cards-grid" role="list">
+                <article class="card reveal" role="listitem">
+                    <div class="card-img-placeholder" style="background: linear-gradient(135deg, #fff0f4 0%, #fce2e9 100%);" aria-hidden="true">
+                        🎂
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Customized Birthday Cake</h3>
+                            <span class="card-price">From ₹600</span>
+                        </div>
+                        <p>Beautiful themed cakes customised exactly to your preferences. Fresh and delicious.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </article>
+                <article class="card reveal" role="listitem">
+                    <div class="card-img-placeholder" style="background: linear-gradient(135deg, #fffafb 0%, #f5dde3 100%);" aria-hidden="true">
+                        🌸
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Floral Tier Cake</h3>
+                            <span class="card-price">From ₹1200</span>
+                        </div>
+                        <p>Elegant multi-tier cakes decorated with fresh blooming flowers for your special events.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </article>
+                <article class="card reveal" role="listitem">
+                    <div class="card-img-placeholder" style="background: linear-gradient(135deg, #e9c46a 0%, #fdf0d5 100%);" aria-hidden="true">
+                        🍪
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Fresh Fruit Cake</h3>
+                            <span class="card-price">₹550</span>
+                        </div>
+                        <p>Soft sponge elegantly layered with fresh seasonal fruits and light cream.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </article>
+                <article class="card reveal" role="listitem">
+                    <div class="card-img-placeholder" style="background: linear-gradient(135deg, #4a3f35 0%, #6a5a4b 100%);" aria-hidden="true">
+                        🍫
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Italiano Dark Chocolate</h3>
+                            <span class="card-price">₹350</span>
+                        </div>
+                        <p>A decadent treat crafted with authentic Italian dark chocolate.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </article>
+                <article class="card reveal" role="listitem">
+                    <div class="card-img-placeholder" style="background: linear-gradient(135deg, #d5bdaf 0%, #e3d5ca 100%);" aria-hidden="true">
+                        🥤
+                        <div class="card-img-shine"></div>
+                    </div>
+                    <div class="card-content">
+                        <div class="card-header-row">
+                            <h3>Choco Brownie Shake</h3>
+                            <span class="card-price">₹190</span>
+                        </div>
+                        <p>Thick, creamy chocolate shake topped with freshly baked brownie bits.</p>
+                        <a href="#order" class="card-cta">Add to Order →</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Bakery Experience Section -->
+        <section id="gallery" class="experience-section" aria-labelledby="experience-title">
+            <div class="flex-container reveal">
+                <div class="split-content">
+                    <span class="section-tag">Our Philosophy</span>
+                    <h2 class="section-title left-align" id="experience-title">The Bakery<br><em>Experience</em></h2>
+                    <p class="experience-text">
+                        Welcome to Mona's Cakes. We use only the finest ingredients to create customized cakes for your
+                        special moments. Whether it's a birthday, anniversary, or a simple craving, every creation is
+                        crafted by hand and baked with love to ensure your celebrations are perfect down to the finest
+                        crumb.
+                    </p>
+                    <div class="stat-row" role="list">
+                        <div class="stat" role="listitem">
+                            <span class="stat-number">8+</span>
+                            <span class="stat-label">Years Baking</span>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <span class="stat-number">50k+</span>
+                            <span class="stat-label">Happy Customers</span>
+                        </div>
+                        <div class="stat" role="listitem">
+                            <span class="stat-number">120+</span>
+                            <span class="stat-label">Cake Varieties</span>
+                        </div>
+                    </div>
+                    <a href="#order" class="btn-order mt-2">Explore the Process</a>
+                </div>
+                <div class="split-image" aria-hidden="true">
+                    <div class="image-blob">👨‍🍳</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section id="reviews" aria-labelledby="reviews-title">
+            <div class="section-header">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title" id="reviews-title">What Our Customers<br><em>Are Saying</em></h2>
+            </div>
+            <div class="reviews-grid" role="list">
+                <article class="review-card reveal" role="listitem">
+                    <div class="review-quote" aria-hidden="true">"</div>
+                    <p class="review-text">I loved the cake! The design was exactly as shown in the picture. The yellow
+                        and white theme looked elegant and classy. Taste was fresh and delicious. Great service and neat
+                        packaging. Thanks Mona for this delicious cake💛</p>
+                    <div class="review-footer">
+                        <div class="review-avatar">H</div>
+                        <div>
+                            <p class="review-author">Hemlata Dharade</p>
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="review-card reveal featured-review" role="listitem">
+                    <div class="review-quote" aria-hidden="true">"</div>
+                    <p class="review-text">The cake was amazing! We cut it very late but it was still fresh and soft.
+                        The flavour was on point and it made the celebration even more special. Thank you for such a
+                        lovely cake! 💛</p>
+                    <div class="review-footer">
+                        <div class="review-avatar">M</div>
+                        <div>
+                            <p class="review-author">Mansi Patil</p>
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        </div>
+                    </div>
+                </article>
+                <article class="review-card reveal" role="listitem">
+                    <div class="review-quote" aria-hidden="true">"</div>
+                    <p class="review-text">We absolutely loved the cake! It was fresh, tasty, and had the perfect amount
+                        of moisture. Other than that, the look, design, and the customised topper were all perfect!</p>
+                    <div class="review-footer">
+                        <div class="review-avatar">S</div>
+                        <div>
+                            <p class="review-author">Sneha Bhosale</p>
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section id="order" aria-labelledby="order-title">
+            <div class="final-cta reveal">
+                <div class="cta-decoration cta-dec-1" aria-hidden="true"></div>
+                <div class="cta-decoration cta-dec-2" aria-hidden="true"></div>
+                <span class="section-tag light">Ready to indulge?</span>
+                <h2 id="order-title">Order Your Cake<br><em>Today</em></h2>
+                <p>Experience the finest handcrafted cakes delivered straight to your door. Fresh, always.</p>
+                <a href="https://wa.me/919876543210?text=Hello%20Mona's%20Cakes,%20I%20would%20like%20to%20order%20a%20cake" class="btn-order btn-large" target="_blank" rel="noopener noreferrer">Order via WhatsApp →</a>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer role="contentinfo">
+            <div class="footer-inner">
+                <a href="#" class="logo footer-logo" aria-label="Mona's Cakes">Mona's Cakes</a>
+                <div class="footer-contact-info">
+                    <p>📍 <a href="https://maps.google.com/?q=Sahyadri+Colony+Pune" target="_blank" rel="noopener noreferrer">Sahyadri Colony, near Gayatri Bhel, New Sangavi, Pune, 411061</a></p>
+                    <p>📞 <a href="tel:+918857072915">088570 72915</a> | 🕒 Closes 9 PM</p>
+                </div>
+                <nav class="footer-links" aria-label="Social and additional links">
+                    <a href="https://www.instagram.com/monas_cake_/" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+                    <a href="https://maps.google.com/?q=Sahyadri+Colony+Pune" target="_blank" rel="noopener noreferrer">Directions</a>
+                </nav>
+                <p>&copy; 2026 Mona's Cakes. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top of page">↑</button>
+
+    <!-- Main script with defer for better performance -->
+    <script src="script.js" defer></script>
+</body>
+
+</html>
